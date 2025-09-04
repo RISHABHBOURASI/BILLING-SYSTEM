@@ -1,0 +1,15 @@
+Enter product name (or 'done' to finish): Apple
+Enter product price: 2
+Enter quantity: 5
+Enter product name (or 'done' to finish): Milk
+Enter product price: 3
+Enter quantity: 2
+Enter product name (or 'done' to finish): done
+
+----- BILL -----
+Apple x 5 = $10.00
+Milk x 2 = $6.00
+Subtotal: $16.00
+Tax (5%): $0.80
+Total: $16.80
+----------------
